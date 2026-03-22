@@ -1,4 +1,4 @@
-🌾 FarmTech Solutions: Pipeline de Dados Agrícolas
+🌾 FarmTech Solutions: Projeto de Agronegócios Digital
 Projeto da FIAP integrando Python e R para gestão e análise de dados agrícolas. O sistema realiza a coleta de dados de manejo de lavouras, calcula insumos necessários, exporta os registros e realiza análises estatísticas automatizadas.
 
 🚀 Funcionalidades
